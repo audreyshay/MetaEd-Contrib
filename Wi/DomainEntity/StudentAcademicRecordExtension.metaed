@@ -1,0 +1,4 @@
+Domain Entity EdFi.StudentAcademicRecord additions
+    bool GraduationStatusOptOut
+        documentation "The student opts out of sharing their graduation status, regardless of completion/earned diploma, upon request."
+        is optional

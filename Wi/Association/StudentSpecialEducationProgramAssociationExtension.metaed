@@ -1,8 +1,4 @@
 Association EdFi.StudentSpecialEducationProgramAssociation additions
-  domain entity EdFi.School
-      documentation ""
-      is required
-      role name FapeResponsible
   descriptor RccPlacementType
     documentation "	Indicates the placement type for the student's RCC placement. Possible values include 'County Placed,' 'Parent Placed,' and 'IEP Team Placed'."
     is optional

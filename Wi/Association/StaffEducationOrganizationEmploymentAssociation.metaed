@@ -3,3 +3,23 @@ shared string EdFi.IdentificationCode
         documentation "A unique number or alphanumeric code assigned to a staff member by a school or school system."
         is required
         role name LocalPerson
+decimal LeaExperience
+    documentation "The years employed by an LEA down to the half-year mark. The format for submitting LEA Experience is a three-digit decimal number with one place after the decimal."
+    is optional
+    total digits 4
+    decimal places 1
+decimal TotalYearsOfExperience
+    documentation "The number of years working at any LEA down to the nearest half-year mark and including the current school year. This should also calculate time worked at both public and private schools. The format for submitting Total Years of Experience is a three-digit decimal number with one place after the decimal."
+    is optional
+    total digits 4
+    decimal places 1
+integer ContractFringeBenefits  
+    documentation "This includes the total of all items under Object Code 200 Employee Benefits in the WUFAR Handbook. They are 210 Retirement, 220 Social Security, 230 Life Insurance, 240 Health Insurance, 250 Other Employee Insurance, and 290 Other Employment Benefits, including cash payments in lieu of benefits. The format does not accept decimal places, and the number should be rounded to nearest dollar between $0-$110,000."
+    is optional
+bool FinalizedSalary  
+    documentation "A Yes or No (Y or N) value that reflects the status of the staff member's final salary as reported by the agency. Leave Final Salary Code blank when the field does not apply to a specific assignment area and position code combination."
+    is optional
+string LocalContractId  
+    documentation "A unique, optional field (max 50 characters) used by an agency for verification purposes to make sure DPI uses the correct local staff contract record."
+    is optional
+    max length 50

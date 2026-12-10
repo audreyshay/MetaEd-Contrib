@@ -1,0 +1,19 @@
+Association EdFi.StaffEducationOrganizationAssignmentAssociation additions
+  integer AssignmentId 
+    documentation "An LEA assignment ID for this record. Unique field to be used by your agency for verification purposes to make sure DPI uses the correct local staff record."
+    is optional
+  descriptor AreaCodeofAssignment
+    documentation "This data element links a particular staff member to the reported area of his or her position and assignment records in WISEstaff."
+    is optional
+  bool BilingualProgram 
+    documentation "This is to indicate whether the employee teach in a state or locally funded bilingual education program."
+    is optional
+  bool LongTermSubstitute  
+    documentation "This is to indicate whether this assignment is being performed by a long-term substitute."
+    is optional
+  bool SchoolBoardApprovedAltEdProgram  
+    documentation "This is to indicate whether this assignment is part of a School Board-approved alternative education program."
+    is optional
+  bool SubcontractedThroughContractedAgency  
+    documentation "This is to indicate whether this assignment is being performed by a subcontracted individual or a teacher of RCC public school students."
+    is optional
