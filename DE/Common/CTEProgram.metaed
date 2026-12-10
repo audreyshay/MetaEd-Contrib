@@ -1,0 +1,7 @@
+Common EdFi.CTEProgram additions
+    bool PathwayConcentrator
+        documentation "Indicates if this pathway is the concentrator."
+        is optional
+    bool LocalArticulation
+        documentation "Local Articualtion agreement indicator"
+        is optional
